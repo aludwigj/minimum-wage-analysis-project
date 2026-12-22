@@ -24,17 +24,27 @@ focusing on the in-state observations and then
 reflecting on the conclusions of the study as 
 a whole in light of my new analysis.
 ## Results
+| Comparison | Before (FTE/restaurant) | After (FTE/restaurant) | Change (FTE/restaurant) |
+|---|---:|---:|---:|
+| New Jersey (state comparison sample) | 20.431 | 20.897 | +0.467 |
+| Pennsylvania (state comparison sample) | 23.380 | 21.097 | -2.283 |
+| New Jersey restaurants starting below $5.05 | 19.963 | 20.648 | +0.685 |
+| New Jersey restaurants starting at or above $5.05 | 25.190 | 20.340 | -4.850 |
+
+The New Jersey–Pennsylvania difference-in-differences estimate is **+2.750 FTE per restaurant**. The difference between the two New Jersey starting-wage groups' changes is **+5.535 FTE per restaurant**. Reweighting part-time employees from 0.5 to 0.6 FTE changed the state estimate only slightly, to 2.682.
+
 ### New Jersey compared with Pennsylvania
 ![Average fast-food employment before and after the wage increase in New Jersey and Pennsylvania](state_comparison.png)
 
 ### New Jersey restaurants by starting wage
 ![Average New Jersey employment before and after the wage increase, split by starting wage](results.png)
 ## Conclusions and Limitations
-Explain what you learned about your research
-question and identify important limitations.
+In this sample, employment in New Jersey rose relative to Pennsylvania, and the New Jersey restaurants that started below the new $5.05 minimum wage had a small average increase in FTE employment. Restaurants already paying at least $5.05 had a larger average decline. Together, these findings do not support the idea that a minimum-wage increase necessarily reduces employment; they do not prove the policy caused the observed changes.
+
+The state comparison depends on the assumption that New Jersey and Pennsylvania would otherwise have had similar employment trends. With only one pre-policy observation, the analysis cannot check that assumption or separate the policy from other economic changes. Results are based on restaurants with complete employment data, and 16 missing starting wages limit the within-New-Jersey comparison. Splitting the data also reduces sample sizes and makes estimates more sensitive to variation.
 ## Project Resources
-- [Jupyter Notebook](insert-notebook-URL)
+- [Jupyter Notebook](https://github.com/aludwigj/minimum-wage-analysis-project/blob/main/ECON3015A_Minimum_Wage_Final_FINAL%20(1).ipynb)
+- [Federal Reserve Economic Data](https://fred.stlouisfed.org/)
 - [Original Project](insert-original-project-URL)
-- [Data Source](insert-data-source-URL)
 This project was completed as part of ECON 3015A
 at California Polytechnic State University.
