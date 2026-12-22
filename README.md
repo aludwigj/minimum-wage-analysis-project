@@ -24,7 +24,11 @@ focusing on the in-state observations and then
 reflecting on the conclusions of the study as 
 a whole in light of my new analysis.
 ## Results
-![This is a plot of New Jersey FTE employment between stores that pay below the new policy amount and stores that already pay more](results.png)
+### New Jersey compared with Pennsylvania
+![Average fast-food employment before and after the wage increase in New Jersey and Pennsylvania](state_comparison.png)
+
+### New Jersey restaurants by starting wage
+![Average New Jersey employment before and after the wage increase, split by starting wage](results.png)
 ## Conclusions and Limitations
 Explain what you learned about your research
 question and identify important limitations.
