@@ -1,7 +1,6 @@
 # minimum-wage-analysis-project
-This project is an analysis of data from A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania regarding how an increase minimum wage effects employment
+This project is an analysis of data from "A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania" regarding how an increase minimum wage effects employment.
 
-Project Title
 ECON 3015A | Programming for Economics and Analytics
 Cal Poly | Fall 2026
 ## Project Overview
