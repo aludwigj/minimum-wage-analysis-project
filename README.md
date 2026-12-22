@@ -24,7 +24,7 @@ focusing on the in-state observations and then
 reflecting on the conclusions of the study as 
 a whole in light of my new analysis.
 ## Results
-![This is a plot of New Jersey employment between stores that pay below the new policy amount and stores that already pay more](results.png)
+![This is a plot of New Jersey FTE employment between stores that pay below the new policy amount and stores that already pay more](results.png)
 ## Conclusions and Limitations
 Explain what you learned about your research
 question and identify important limitations.
