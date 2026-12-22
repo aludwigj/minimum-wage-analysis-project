@@ -43,6 +43,5 @@ In this sample, employment in New Jersey rose relative to Pennsylvania, and the 
 The state comparison depends on the assumption that New Jersey and Pennsylvania would otherwise have had similar employment trends. With only one pre-policy observation, the analysis cannot check that assumption or separate the policy from other economic changes. Results are based on restaurants with complete employment data, and 16 missing starting wages limit the within-New-Jersey comparison. Splitting the data also reduces sample sizes and makes estimates more sensitive to variation.
 ## Project Resources
 - [Jupyter Notebook](https://github.com/aludwigj/minimum-wage-analysis-project/blob/main/ECON3015A_Minimum_Wage_Final_FINAL%20(1).ipynb)
-- [Original Project](Card-MinimumWagesEmployment-1994%20(3).pdf)
 This project was completed as part of ECON 3015A
 at California Polytechnic State University.
